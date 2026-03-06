@@ -1,0 +1,19 @@
+{
+  "university": "香港理工大学",
+  "university_en": "The Hong Kong Polytechnic University",
+  "faculty": "酒店与旅游",
+  "program_name": "MSc in Artificial Intelligence in Hospitality",
+  "deadlines": {},
+  "requirements": {
+    "ielts_min": 3.0,
+    "toefl_min": 400
+  },
+  "urls": {
+    "program_page": "https://www.polyu.edu.hk/shtm/study/taught-postgraduate-programmes_v2/master-of-science-scheme-in-hospitality-and-tourism-management/mscpgd-in-artificial-intelligence-in-hospitality/",
+    "apply": "https://www38.polyu.edu.hk/eAdmission/"
+  },
+  "scraped_at": "2026-03-06",
+  "verified": false,
+  "verified_at": null,
+  "verify_notes": null
+}
