@@ -1,0 +1,1021 @@
+[
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "MSc in Accountancy",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-science-in-accountancy/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "5 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "MSc in Accounting and Finance Analytics",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-science-in-accounting-and-finance-analytics/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "MSc in Economics (Applied Economics/Digital Economics)",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-science-in-economics---applied-economics_digital-economics/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "Master of / PgD in Professional Accounting",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-postgraduate-diploma-in-professional-accounting/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "Master of Corporate Governance",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-corporate-governance---mix/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "MSc in ESG and Sustainability",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-science-in-esg-and-sustainability/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year",
+    "tuition_fee": "HK$ 360,000"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "Master of Finance (Corporate Finance) - FT",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance---corporate-finance---ft/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "Master of Finance (Corporate Finance) - PT",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance---corporate-finance---pt/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "Master of Finance (Investment Management) - FT",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance---investment-management-ft/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "Master of Finance (Investment Management) - PT",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance---investment-management-pt/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "金融学硕士项目（企业金融）",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance-corporate-finance-chinese/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "金融学硕士项目（投资管理）",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance-investment-management-chs/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "会计与金融",
+    "program_name": "大数据会计与金融理学硕士项目",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-science-in-accounting-and-finance-with-big-data-chs/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "计算机",
+    "program_name": "Master of Science in Blockchain Technology",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/msc-bt/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "计算机",
+    "program_name": "Master of Science in Metaverse Technology",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/mscmt/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "计算机",
+    "program_name": "Master of Science in Information Technology",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/mscit/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "5 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "计算机",
+    "program_name": "Master of Science in Agentic AI Systems",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/mscas/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "计算机",
+    "program_name": "Master of Science in Cybersecurity",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/msccys/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "计算机",
+    "program_name": "HKXRA x PolyU MScMT Best Project Awards cum XR Dialogue Successfully Held at PolyU",
+    "deadlines": {
+      "found_dates": [
+        "20 Nov 2025"
+      ]
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/comp/news-and-events/news/2025/1120_hkxra-x-polyu-mscmt-best-project-awards/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "tuition_fee": "HK$ 100,000"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "数据科学与AI",
+    "program_name": "Master of Science in Artificial Intelligence and Big Data Computing (62037-FAI/PAI)",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/dsai/study/tpg/mscaibd/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year",
+    "tuition_fee": "HK$ 12,900"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "数据科学与AI",
+    "program_name": "Master of Science in Data Science and Analytics (62027-DFM-DPM)",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/dsai/study/tpg/mscdsa/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "5 year",
+    "tuition_fee": "HK$ 12,900"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "设计",
+    "program_name": "10 EID Graduates and Students excel at the Architecture MasterPrize 2025",
+    "deadlines": {
+      "found_dates": [
+        "6 Jan 2026"
+      ]
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/sd/news-and-events/news/2026/20260106-10-eid-graduates-and-students-excel-at-the-architecture-masterprize-2025/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "理学院",
+    "program_name": "MSc in Sustainable Technology for Carbon NeutralityProgramme Code: 12060",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/abct/study/taught-postgraduate-programmes/master-of-science-in-sustainable-technology-for-carbon-neutrality/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "duration_ft": "1 year",
+    "tuition_fee": "HK$ 7,000"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "理学院",
+    "program_name": "Master of Science in Microelectronics Technology & Materials",
+    "deadlines": {},
+    "requirements": {},
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/ap/study/taught-postgraduate-progromme/master-of-science-in-microelectronics-technology-and-materials/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06",
+    "tuition_fee": "HK$ 228,000"
+  },
+  {
+    "university": "香港理工大学",
+    "university_en": "The Hong Kong Polytechnic University",
+    "faculty": "酒店与旅游",
+    "program_name": "MSc in Artificial Intelligence in Hospitality",
+    "deadlines": {},
+    "requirements": {
+      "ielts_min": 3.0,
+      "toefl_min": 400
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/shtm/study/taught-postgraduate-programmes_v2/master-of-science-scheme-in-hospitality-and-tourism-management/mscpgd-in-artificial-intelligence-in-hospitality/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-BME",
+    "program_name": "Master of Science in Biomedical Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bme/study/taught-postgraduate-programmes/master-of-science-in-biomedical-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-BME",
+    "program_name": "Master of Science in Sports Technology and Management",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bme/study/taught-postgraduate-programmes/master-of-science-in-sports-technology-and-management/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-BME",
+    "program_name": "Research Postgraduate Programme",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bme/study/research-postgraduate-programme/doctor-of-philosophy-and-master-of-philosophy/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-EEE",
+    "program_name": "Master of Science in Electrical Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/eee/study/taught-postgraduate-programmes/master-of-science-in-electrical-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-EEE",
+    "program_name": "Master of Science in Electronic and Information Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/eee/study/taught-postgraduate-programmes/master-of-science-in-electronic-and-information-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-EEE",
+    "program_name": "Master of Science in Electric Vehicles",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/eee/study/taught-postgraduate-programmes/master-of-science-in-electric-vehicles/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-EEE",
+    "program_name": "Master of Science in Microelectronics and Quantum Systems Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/eee/study/taught-postgraduate-programmes/msc-in-microelectronics/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-EEE",
+    "program_name": "Read more",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/EEE/Study/Taught%20Postgraduate%20Programmes/Master%20of%20Science%20in%20Electrical%20Engineering",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ISE",
+    "program_name": "Master of Science in Knowledge and Technology Management",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/ise/study/taught-postgraduate-programmes/master-of-science-in-knowledge-and-technology-management/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ISE",
+    "program_name": "Master of Science in Industrial Logistics Systems",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/ise/study/taught-postgraduate-programmes/master-of-science-in-industrial-logistics-systems/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ISE",
+    "program_name": "Master of Science in Smart Manufacturing",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/ise/study/taught-postgraduate-programmes/master-of-science-in-smart-manufacturing/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ISE",
+    "program_name": "Master of Science in Information Systems in Xian",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/ise/study/taught-postgraduate-programmes/master-of-science-in-information-systems-in-xian/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ME",
+    "program_name": "Master of Science in Intelligent Robotics Engineering 智能機械人工程學理學碩士學位",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/me/study/taught-postgraduate-programmes/msc-in-intelligent-robotics-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ME",
+    "program_name": "Master of Science in Mechanical Engineering 機械工程學理學碩士學位",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/me/study/taught-postgraduate-programmes/msc-in-mechanical-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "工程-ME",
+    "program_name": "Master of Science in Sustainable Energy 可持續能源理學碩士學位",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/me/study/taught-postgraduate-programmes/msc-in-sustainable-energy/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BEEE",
+    "program_name": "Master of Engineering in Building Services Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/beee/study/taught-postgraduate-programmes/master-of-engineering-in-building-services-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BEEE",
+    "program_name": "Master of Science in Building Services Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/beee/study/taught-postgraduate-programmes/master-of-science-in-building-services-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BEEE",
+    "program_name": "Master of Science in Facility Management",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/beee/study/taught-postgraduate-programmes/master-of-science-in-facility-management/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BEEE",
+    "program_name": "Master of Science in Fire and Safety Engineering",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/beee/study/taught-postgraduate-programmes/master-of-science-in-fire-and-safety-engineering/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BEEE",
+    "program_name": "Master of Science in High Performance Buildings",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/beee/study/taught-postgraduate-programmes/master-of-science-in-high-performance-buildings/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BEEE",
+    "program_name": "Master of Science in Carbon Neutral Cities and Urban Sustainability",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/beee/study/taught-postgraduate-programmes/master-of-science-in-sustainable-urban-development/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BRE",
+    "program_name": "Master of Science in Intelligent Construction",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bre/study/taught-postgraduate-programmes/master-of-science-in-intelligent-construction/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BRE",
+    "program_name": "Master of Science in International Real Estate",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bre/search-result/?q=Master%20of%20Science%20in%20International%20Real%20Estate",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BRE",
+    "program_name": "Master of Science in Construction Law and Dispute Resolution",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bre/search-result/?q=Master%20of%20Science%20in%20Construction%20Law%20and%20Dispute%20Resolution",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BRE",
+    "program_name": "Master of Science in Construction and Real Estate",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bre/search-result/?q=Master%20of%20Science%20in%20Construction%20and%20Real%20Estate",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-BRE",
+    "program_name": "Master of Science in Project Management",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/bre/search-result/?q=Master%20of%20Science%20in%20Project%20Management",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-LSGI",
+    "program_name": "Master of Science in Urban Informatics and Smart Cities",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/lsgi/study/taught-postgraduate-programmes/msc-in-urban-informatics-and-smart-cities/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "建筑-LSGI",
+    "program_name": "Master of Science in Geomatics",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/lsgi/study/taught-postgraduate-programmes/msc-in-geomatics/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Social Work",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-social-work/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Applied Psychology",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-applied-psychology/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Applied Psychology (Diverse Learning Needs)",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-applied-psychology-diverse-learning-needs/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Arts in Guidance and Counselling",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-arts-in-guidance-and-counselling/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Arts in Marriage and Family Therapy",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-arts-in-marriage-and-family-therapy/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Arts in Mental Health",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-arts-in-mental-health/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Arts in School and Community Psychology",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-arts-in-school-and-community-psychology/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Arts in Social Policy and Social Development",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-arts-in-social-policy-and-social-development/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master of Arts in Social Work (Family-centred Practice and Family Therapy)",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-arts-in-social-work-family-centred-practice-and-family-therapy/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "健康-APSS",
+    "program_name": "Master Programme",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/apss/search-result/?q=Master%20Programme",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "人文-CBS",
+    "program_name": "Master of Speech Therapy (MST)",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/lst/study/taught-postgraduate-programmes/master-of-speech-therapy/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "人文-CBS",
+    "program_name": "Master of Science in Generative AI and the Humanities (MScGAH)",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/lst/study/taught-postgraduate-programmes/master-of-science-in-generative-ai-and-the-humanities/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  },
+  {
+    "faculty": "人文-CBS",
+    "program_name": "Master of Arts in Global Communication and Event Hosting Arts",
+    "university": "香港理工大学",
+    "deadlines": {
+      "early_round": "2025-10-15",
+      "main_round": "2026-01-15",
+      "extended_round": "2026-04-30"
+    },
+    "urls": {
+      "program_page": "https://www.polyu.edu.hk/lst/study/taught-postgraduate-programmes/master-of-arts-in-global-communication-and-event-hosting-arts/",
+      "apply": "https://www38.polyu.edu.hk/eAdmission/"
+    },
+    "scraped_at": "2026-03-06"
+  }
+]
