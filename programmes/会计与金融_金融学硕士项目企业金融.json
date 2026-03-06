@@ -3,12 +3,35 @@
   "university_en": "The Hong Kong Polytechnic University",
   "faculty": "会计与金融",
   "program_name": "金融学硕士项目（企业金融）",
-  "deadlines": {},
-  "requirements": {},
+  "degree_type": null,
+  "study_mode": null,
+  "duration_ft": null,
+  "duration_pt": null,
+  "tuition_fee": null,
+  "language": "English",
+  "deadlines": {
+    "early_round": null,
+    "main_round": null,
+    "extended_round": null,
+    "semester2_round": null
+  },
+  "requirements": {
+    "gpa_min": null,
+    "gpa_note": null,
+    "ielts_min": null,
+    "toefl_min": null,
+    "language_waiver": null,
+    "work_experience": null,
+    "portfolio": null,
+    "interview": null,
+    "other": null
+  },
   "urls": {
     "program_page": "https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance-corporate-finance-chinese/",
     "apply": "https://www38.polyu.edu.hk/eAdmission/"
   },
+  "intake": "September 2026",
+  "rolling_admission": true,
   "scraped_at": "2026-03-06",
   "verified": false,
   "verified_at": null,

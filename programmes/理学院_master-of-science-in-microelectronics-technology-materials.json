@@ -3,14 +3,36 @@
   "university_en": "The Hong Kong Polytechnic University",
   "faculty": "理学院",
   "program_name": "Master of Science in Microelectronics Technology & Materials",
-  "deadlines": {},
-  "requirements": {},
+  "degree_type": null,
+  "study_mode": null,
+  "duration_ft": null,
+  "duration_pt": null,
+  "tuition_fee": "HK$ 228,000",
+  "language": "English",
+  "deadlines": {
+    "early_round": null,
+    "main_round": null,
+    "extended_round": null,
+    "semester2_round": null
+  },
+  "requirements": {
+    "gpa_min": null,
+    "gpa_note": null,
+    "ielts_min": null,
+    "toefl_min": null,
+    "language_waiver": null,
+    "work_experience": null,
+    "portfolio": null,
+    "interview": null,
+    "other": null
+  },
   "urls": {
     "program_page": "https://www.polyu.edu.hk/ap/study/taught-postgraduate-progromme/master-of-science-in-microelectronics-technology-and-materials/",
     "apply": "https://www38.polyu.edu.hk/eAdmission/"
   },
+  "intake": "September 2026",
+  "rolling_admission": true,
   "scraped_at": "2026-03-06",
-  "tuition_fee": "HK$ 228,000",
   "verified": false,
   "verified_at": null,
   "verify_notes": null
